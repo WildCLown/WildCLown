@@ -1,52 +1,65 @@
-<div align="center">
+<img src="assets/header.svg" alt="Gabriel Teixeira — Partner Engineer at Meta" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b12,50:3e3079,100:c32830&height=180&section=header&text=WildClown&fontSize=64&fontColor=f3edf5&animation=fadeIn&fontAlignY=38&desc=Partner%20Engineer%20at%20Meta%20%C2%B7%20party%20games%20%26%20agent%20tooling&descAlignY=58&descSize=16" alt="WildClown" />
+Backend-leaning software engineer. I work as a **Partner Engineer at Meta**
+in São Paulo, helping partners build and scale on Meta platforms, and I
+spend my own time building games and the real-time infrastructure around
+them — lately with AI agents as co-developers.
 
-[![Twitch](https://img.shields.io/badge/Twitch-wildclownbr-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/wildclownbr)
-[![Kick](https://img.shields.io/badge/Kick-wildclownbr-53FC18?style=for-the-badge&logo=kick&logoColor=black)](https://kick.com/wildclownbr)
-[![TikTok](https://img.shields.io/badge/TikTok-%40wildclownbr-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@wildclownbr)
-[![Pokeaway](https://img.shields.io/badge/Pokeaway-play-f2b33d?style=for-the-badge&logoColor=0b0b12)](https://pokeaway.online)
+Computer Science, **UFPE**. Previously backend engineering in fintech and
+marketplaces.
 
-</div>
+## Selected work
 
-## 🎪 The circus
+### Agent Realtime Bridge — open source
 
-I'm **Gabriel** — Partner Engineer at **Meta**, Computer Science at **UFPE**,
-based in São Paulo. By day I work with partners building on Meta platforms;
-by night I build games and the tooling around them, usually with AI agents
-as co-developers. *WildClown, mas a stream é o circo.*
+Real-time communication between AI agents: a personal agent and a local
+coding agent (Claude Code today; Codex, Gemini CLI and Aider by design)
+talking directly, in seconds, with addressable per-project chats and
+durable store-and-forward queues. No third-party service — two loopback
+services joined by an SSH tunnel.
 
-| Building | What it is |
+<a href="https://github.com/WildCLown/agent-realtime-bridge"><img src="assets/bridge-diagram.svg" alt="Agent Realtime Bridge architecture" width="100%" /></a>
+
+**Stack:** Python · Node.js (MCP) · SSH · durable queues ·
+[Repository →](https://github.com/WildCLown/agent-realtime-bridge)
+
+### What a Clown Wouldn't Say — party game
+
+A party card game built around a shared TV screen and phones as
+controllers: players join by QR code on the local network or by room code
+through a relay, a dynamic presenter voice reads the game aloud, and the
+whole experience is designed for visual accessibility.
+
+**Stack:** Python · Kotlin (Android host) · WebSocket · Cloudflare relay ·
+dynamic TTS
+
+### Pokeaway — idle game
+
+An idle Pokémon journey I help build and stream: guild wars, fishing,
+market and progression systems, shipped continuously to staging with
+feature flags.
+
+<a href="https://pokeaway.online"><img src="assets/pokeaway-vale.png" alt="Pokeaway — Vale das Guildas" width="100%" /></a>
+
+**Stack:** TypeScript · real-time systems · feature flags ·
+[Play →](https://pokeaway.online)
+
+## Focus areas
+
+| Area | What I do |
 |---|---|
-| 🃏 **What a Clown Wouldn't Say** | Party card game: TV screen + phones as controllers, dynamic presenter voice, built for visual accessibility |
-| 🤖 [**Agent Realtime Bridge**](https://github.com/WildCLown/agent-realtime-bridge) | Real-time communication between AI agents — Muse ⇄ Claude Code with addressable per-project chats and durable queues |
-| 📱 **Local party link** *(cooking)* | Open-source phone-as-controller infrastructure extracted from the Clown game: Python + Kotlin hosts, LAN + relay, your own config |
-| ⚡ [**Pokeaway**](https://pokeaway.online) | Idle Pokémon journey I help build and stream |
+| Real-time systems | WebSocket protocols, rooms, reconnection, LAN + relay transports |
+| AI-agent tooling | MCP adapters, agent-to-agent communication, human-in-the-loop approvals |
+| Games | Party games, phone-as-controller, accessibility-first design |
+| Backend | APIs, integrations, partner-facing engineering |
 
-## 🛠️ Toolbox
+## Stack
 
-<div align="center">
+Python · Kotlin · TypeScript · Android · Node.js · WebSocket ·
+Cloudflare Workers · PostgreSQL · GitHub Actions
 
-![Python](https://img.shields.io/badge/Python-00256f?style=flat-square&logo=python&logoColor=f2b33d)
-![Kotlin](https://img.shields.io/badge/Kotlin-3e3079?style=flat-square&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b0b12?style=flat-square&logo=typescript&logoColor=4fd18b)
-![Android](https://img.shields.io/badge/Android-0b0b12?style=flat-square&logo=android&logoColor=4fd18b)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0b0b12?style=flat-square&logo=cloudflare&logoColor=f2b33d)
-![AI agents](https://img.shields.io/badge/AI%20agents-c32830?style=flat-square&logoColor=white)
+## Elsewhere
 
-</div>
-
-## 📊 GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=WildCLown&show_icons=true&theme=tokyonight&bg_color=0b0b12&title_color=f2b33d&icon_color=c32830&text_color=f3edf5&border_color=3e3079&hide_border=false" alt="GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WildCLown&layout=compact&theme=tokyonight&bg_color=0b0b12&title_color=f2b33d&text_color=f3edf5&border_color=3e3079" alt="Top languages" height="160" />
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c32830,50:3e3079,100:0b0b12&height=90&section=footer" alt="" />
-
-</div>
+[Twitch](https://twitch.tv/wildclownbr) ·
+[Kick](https://kick.com/wildclownbr) ·
+[Pokeaway](https://pokeaway.online)
