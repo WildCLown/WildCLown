@@ -31,7 +31,7 @@ through a relay, a dynamic presenter voice reads the game aloud, and the
 whole experience is designed for **visual accessibility**.
 
 **Stack:** Python · Kotlin (Android host) · WebSocket · Cloudflare relay ·
-dynamic TTS · **Available on itch.io**
+dynamic TTS · [**Available on itch.io →**](https://wildclown.itch.io/what-a-clown-wouldnt-say)
 
 ## Stack
 
