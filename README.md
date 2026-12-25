@@ -28,30 +28,10 @@ services joined by an SSH tunnel.
 A party card game built around a shared TV screen and phones as
 controllers: players join by QR code on the local network or by room code
 through a relay, a dynamic presenter voice reads the game aloud, and the
-whole experience is designed for visual accessibility.
+whole experience is designed for **visual accessibility**.
 
 **Stack:** Python · Kotlin (Android host) · WebSocket · Cloudflare relay ·
-dynamic TTS
-
-### Pokeaway — idle game
-
-An idle Pokémon journey I help build and stream: guild wars, fishing,
-market and progression systems, shipped continuously to staging with
-feature flags.
-
-<a href="https://pokeaway.online"><img src="assets/pokeaway-vale.png" alt="Pokeaway — Vale das Guildas" width="100%" /></a>
-
-**Stack:** TypeScript · real-time systems · feature flags ·
-[Play →](https://pokeaway.online)
-
-## Focus areas
-
-| Area | What I do |
-|---|---|
-| Real-time systems | WebSocket protocols, rooms, reconnection, LAN + relay transports |
-| AI-agent tooling | MCP adapters, agent-to-agent communication, human-in-the-loop approvals |
-| Games | Party games, phone-as-controller, accessibility-first design |
-| Backend | APIs, integrations, partner-facing engineering |
+dynamic TTS · **Available on itch.io**
 
 ## Stack
 
