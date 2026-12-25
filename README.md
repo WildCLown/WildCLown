@@ -23,7 +23,7 @@ services joined by an SSH tunnel.
 **Stack:** Python · Node.js (MCP) · SSH · durable queues ·
 [Repository →](https://github.com/WildCLown/agent-realtime-bridge)
 
-### What a Clown Wouldn't Say — party game
+### What a Clown Wouldn't Say (WACWS) — party game
 
 A party card game built around a shared TV screen and phones as
 controllers: players join by QR code on the local network or by room code
